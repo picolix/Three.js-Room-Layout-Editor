@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3Dレイアウトシミュレーター</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="controls">
+        <button id="saveButton">保存</button>
+        <button id="loadButton">戻す</button>
+    </div>
+    <div id="customDialog" class="hidden">
+        <p id="dialogMessage"></p>
+    </div>
+    <script type="importmap">{
+        "imports": {
+          "three": "./three.module.js"
+        }
+      }
+    </script>
+    <script src="main-006-rotate.js" type="module"></script>
+</body>
+</html>

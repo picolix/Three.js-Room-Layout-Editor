@@ -1,0 +1,61 @@
+/* style.css */
+body {
+    margin: 0;
+    overflow: hidden; /* スクロールバーを非表示 */
+}
+/* Three.jsが生成するキャンバス要素に対するスタイル設定 */
+canvas {
+　　display: block; /* インライン要素による隙間を防ぐ */
+}
+/* 保存・戻すボタンのスタイル */
+#controls {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 101; /* 3Dキャンバスの上に表示 */
+    display: flex;
+    gap: 10px;
+}
+#controls button {
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: background-color 0.2s;
+}
+#controls button:hover {
+    background-color: #45a049;
+}
+
+/* カスタムダイアログのスタイル */
+#customDialog {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.8); /* 通常（成功時）の背景色 */
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    z-index: 1000;
+    opacity: 1;
+    transition: opacity 0.5s, visibility 0.5s;
+    text-align: center;
+}
+#customDialog.hidden {
+    opacity: 0;
+    visibility: hidden; /* 非表示時にクリックできないようにする */
+}
+#customDialog p {
+    margin: 0;
+    font-weight: bold;
+}
+/* エラー時のスタイル */
+#customDialog.error {
+    background-color: #d32f2f; /* エラー（赤系）の背景色 */
+}
